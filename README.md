@@ -1,3 +1,19 @@
+<p>
+    Как запустить: <br />
+    <ol>
+        <li>Скачать проект из репозитория</li>
+        <li>composer install</li>
+        <li>Прописать доступы к БД в .env</li>
+        <li>Для почты можно прописать MAIL_MAILER=log либо прописать свои доступы</li>
+        <li>Запустить миграции php artisan migrate:fresh --seed</li>
+        <li>Запустить php artisan jwt:secret</li>
+        <li>Добавить в .env AUTH_GUARD="api"</li>
+        <li>Если не видит роуты АПИ то запустить php artisan install:api</li>
+        <li>Запустить сервер php artisan serve</li>
+        <li>Можно работать</li>
+    </ol>
+</p>
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
