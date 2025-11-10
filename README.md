@@ -10,6 +10,7 @@
         <li>Добавить в .env AUTH_GUARD="api"</li>
         <li>Если не видит роуты АПИ то запустить php artisan install:api</li>
         <li>Запустить сервер php artisan serve</li>
+        <li>Данные для входа: email - test@example.com , password - 123</li>
         <li>Можно работать</li>
     </ol>
 </p>
